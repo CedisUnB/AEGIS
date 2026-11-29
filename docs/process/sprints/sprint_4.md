@@ -11,7 +11,7 @@
 !!! abstract "Objetivo da Sprint"
     **O que pretendemos entregar de valor prático nesta iteração para o software?**<br>
     Finalizar a implementação do MVP1 com a execução da Feature 3 (Painel de Progresso) e execução das tarefas de configuração de segurança 
-    definidas no início do projeto.
+    definidas no início do projeto e encontradas durante a auditoria de segurança.
 
 ### Histórias de Usuário Planejadas — Feature 3: Painel de Progresso
 
